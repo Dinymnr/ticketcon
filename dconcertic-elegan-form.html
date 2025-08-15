@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D,Concertic</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f5f2;
+        margin: 0;
+        padding: 0;
+        color: #333;
+    }
+    header {
+        background-color: #3a4e66;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+    }
+    .slider {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding: 10px;
+    }
+    .slide {
+        flex: none;
+        width: 300px;
+        margin: 10px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        scroll-snap-align: start;
+        text-align: center;
+    }
+    .slide img {
+        max-width: 100%;
+        border-radius: 10px 10px 0 0;
+    }
+    .slide small {
+        display: block;
+        font-size: 0.7em;
+        color: #777;
+        margin-bottom: 5px;
+    }
+    button {
+        background-color: #d4a5a5;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+    }
+    section.form-section {
+        background: #fff;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    section.form-section h2 {
+        color: #3a4e66;
+    }
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    footer {
+        background-color: #3a4e66;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+        margin-top: 2rem;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>D,Concertic</h1>
+    <p>Jual tiket konser artis favoritmu!</p>
+</header>
+
+<section class="slider">
+    <div class="slide">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Taylor_Swift_Red_Tour_2013.jpg" alt="Taylor Swift">
+        <small>Foto: CC BY 2.0 Wikimedia Commons</small>
+        <h3>Taylor Swift Tour</h3>
+        <button>Tambah ke Keranjang</button>
+    </div>
+    <div class="slide">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/BTS_Wembley_Stadium_2019.jpg" alt="BTS">
+        <small>Foto: CC BY 3.0 Wikimedia Commons</small>
+        <h3>BTS Live in Concert</h3>
+        <button>Tambah ke Keranjang</button>
+    </div>
+    <div class="slide">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/One_Intimate_Night_Concert_With_Tulus.jpg" alt="Tulus">
+        <small>Foto: CC BY 3.0 Wikimedia Commons</small>
+        <h3>Tulus Intimate Night</h3>
+        <button>Tambah ke Keranjang</button>
+    </div>
+    <div class="slide">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Nadin_Amizah_Java_Jazz_Festival_2020.jpg" alt="Nadin Amizah">
+        <small>Foto: Public Domain (Indonesia)</small>
+        <h3>Nadin Amizah Live</h3>
+        <button>Tambah ke Keranjang</button>
+    </div>
+</section>
+
+<section class="form-section">
+    <h2>Kritik & Saran</h2>
+    <form>
+        <textarea placeholder="Tulis kritik atau saran kamu..." rows="4"></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+<section class="form-section">
+    <h2>Testimoni Pelanggan</h2>
+    <form>
+        <input type="text" placeholder="Nama">
+        <textarea placeholder="Tulis testimoni kamu..." rows="3"></textarea>
+        <button type="submit">Kirim Testimoni</button>
+    </form>
+</section>
+
+<footer>
+    <p>Alamat: Jl. MarkLEE Disini | IG: @d,concertic. | TikTok: @d,concertic. | Email: d,concertic@gmail.com</p>
+</footer>
+
+</body>
+</html>
